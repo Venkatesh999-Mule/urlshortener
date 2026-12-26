@@ -3,6 +3,7 @@ pipeline {
 
     environment {
         IMAGE_NAME = 'mulevenkatesh/urlshortener'
+        PATH = "/Users/venkey/.docker/bin:${env.PATH}"
     }
 
     stages {

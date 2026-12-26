@@ -1,0 +1,11 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: urlshortener-service
+spec:
+  type: ClusterIP
+  selector:
+    app: urlshortener
+  ports:
+    - port: 8080
+      targetPort: 8080
